@@ -1,0 +1,14 @@
+{
+  "name": "@p0z402/engine",
+  "version": "0.2.0",
+  "description": "Patient Zero meme contagion engine - TypeScript interface",
+  "main": "dist/engine.js",
+  "types": "dist/engine.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
